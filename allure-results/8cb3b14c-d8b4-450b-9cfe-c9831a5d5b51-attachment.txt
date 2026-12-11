@@ -1,0 +1,4 @@
+API Returned City: Kochi
+API Returned CheckInDate: 2026-12-18 00:00:00
+API Returned CheckOutDate: 2026-12-20 00:00:00
+Popup not displayed

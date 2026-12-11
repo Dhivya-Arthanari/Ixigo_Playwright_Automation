@@ -1,0 +1,20 @@
+{
+  "name": "ixigo_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.5",
+    "allure-playwright": "^3.15.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
